@@ -8,4 +8,4 @@ def minus(a, b):
     return a - b
 
 def times(a, b):
-    return int(a * b)
+    return int(round(a * b, 2))
