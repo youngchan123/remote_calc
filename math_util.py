@@ -3,3 +3,6 @@ def plus(a, b):
 
 def div(a, b):
     return a / b
+
+def minus(a, b):
+    return a - b
